@@ -1,0 +1,1 @@
+[Épaules et torse](http://inmoov.fr/shoulder-and-torso/)
