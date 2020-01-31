@@ -1,4 +1,4 @@
-# Schéma pour le fonctionnement du GUI pour Inmoov : 
+# Schéma pour le fonctionnement du GUI pour InMoov : 
 
 ![schema](https://user-images.githubusercontent.com/31974203/73569713-f0617e80-4438-11ea-900c-2decbbf61388.png)
 
