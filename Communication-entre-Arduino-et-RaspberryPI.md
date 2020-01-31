@@ -5,7 +5,8 @@ Il est possible de controller les servos moteurs directement à partir d'un Rasp
 Tout d'abord, il est nécessaire de programmer les Arduinos afin de pouvoir recevoir les instructions depuis le RaspberryPI via USB.
 
 Voici un exemple de code simple en C pour le Arduino :
-`#include <Servo.h> 
+`
+#include <Servo.h> 
 
 String message = ""; // pour la réception du data depuis le usb
 
@@ -36,7 +37,8 @@ void loop()
     servos[servoId].write(vitesseChoisie);
   }
   
-} `
+} 
+`
 
 Pour un cas spécifique ou la réception de données depuis certains censeurs, le code pourrait être facilement adapté. Dans l'exemple expliqué précédemment, le arduino reçoit un instruction sous cette forme : 00;180 où 00 est l'index du moteur et 180 la position désirée. 
  
