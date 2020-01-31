@@ -6,7 +6,7 @@ Tout d'abord, il est nécessaire de programmer les Arduinos afin de pouvoir rece
 
 Voici un exemple de code simple en C pour le Arduino :
 
-`  #include <Servo.h> `
+`  #include <Servo.h> 
    ` String message = ""; // pour la réception du data depuis le usb` 
    ` Servo servos[2]; // incrémenter pour chaque servo connecté` 
 
