@@ -42,4 +42,7 @@ void loop()
 
 ***
 Pour un cas spécifique ou la réception de données depuis certains censeurs, le code pourrait être facilement adapté. Dans l'exemple expliqué précédemment, le arduino reçoit un instruction sous cette forme : 00;180 où 00 est l'index du moteur et 180 la position désirée. 
+
+### Code nécessaire sur le RaspberryPi
+
  
