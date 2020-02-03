@@ -13,3 +13,6 @@ Voici les étapes pour créer un "Applet" personnalisé.
 # "Applets" déjà configurés
 - "InMoov trigger thumbs up" : fait faire un pouce à la main d'InMoov
 - "InMoov trigger call me" : fait faire un signe d'appel à la main d'InMoov
+
+
+- Étienne Bouchard, Lisa Caissy et Jimmy Pellerin
