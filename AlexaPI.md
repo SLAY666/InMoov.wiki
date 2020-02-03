@@ -1,4 +1,4 @@
-## Étapes d'installation:
+# Étapes d'installation:
 
 ### 1. Création ou connexion au compte d'Amazon : https://developer.amazon.com 
 
@@ -20,16 +20,16 @@
 
 Dans la section "Allow origins", entrez les URLs suivants: 
 
-`https://localhost:5050 `
-`http://localhost:5050 `
-`http://IP_DE_VOTRE_DEVICE:5050`
+`https://localhost:5050 `,
+`http://localhost:5050 `,
+`http://IP_DE_VOTRE_DEVICE:5050`,
 `https://IP_DE_VOTRE_DEVICE:5050`
 
 Dans la section "Allowed return URLs
 
-`https://localhost:5050/code `
-`http://localhost:5050/code `
-`http://IP_DE_VOTRE_DEVICE:5050/code`
+`https://localhost:5050/code `,
+`http://localhost:5050/code `,
+`http://IP_DE_VOTRE_DEVICE:5050/code`,
 `https://IP_DE_VOTRE_DEVICE:5050/code`
 
 Une fois la création du produit terminé, vous pouvez suivre les étapes du guide ci-dessous en commencant par l'étape 2 "Install AlexaPi".
