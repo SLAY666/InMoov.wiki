@@ -41,7 +41,7 @@ Une fois le repository clôné, configuré votre device en allant dans le fichie
 
 Voici le contenu du fichier config.yaml
 
-'''yaml
+```yaml
 # See https://github.com/alexa-pi/AlexaPi/wiki/Audio-setup-&-debugging
 # to get a better idea of how to set things in here
 
@@ -247,3 +247,4 @@ platforms:
       processing_end: ""
       failure: ""
       success: ""
+```
