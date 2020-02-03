@@ -49,6 +49,7 @@ Voici ce qui a été fait lors des premières cours afin de tester les connexion
 Voici le code afin d’obtenir une telle interface : 
 
 ***
+```python
 import serial
 import sys
 from tkinter import *
@@ -119,6 +120,7 @@ mywin = MyWindow(window)
 window.title('Hello Python')
 window.geometry("500x300+10+10")
 window.mainloop()
+```
 ***
 De plus, il est important de remplacer le « COM6 » par le port qui correspond à votre Arduino. Afin de déterminer le port attribué à votre Arduino il faut installer l’application Arduino sur votre poste puis aller dans l’onglet « outils » puis appuyer sur port.
 
