@@ -6,7 +6,6 @@ Tout d'abord, il est nécessaire de programmer les Arduinos afin de pouvoir rece
 
 Voici un exemple de code simple en C pour le Arduino :
 
-***
 ```c
 #include <Servo.h> 
 
@@ -40,7 +39,6 @@ void loop()
   }
 } 
 ```
-***
 Pour un cas spécifique ou la réception de données depuis certains censeurs, le code pourrait être facilement adapté. Dans l'exemple expliqué précédemment, le arduino reçoit un instruction sous cette forme : 00;180 où 00 est l'index du moteur et 180 la position désirée. 
 
 ### Code nécessaire sur le RaspberryPi
@@ -48,7 +46,6 @@ Voici ce qui a été fait lors des premières cours afin de tester les connexion
 
 Voici le code afin d’obtenir une telle interface : 
 
-***
 ```python
 import serial
 import sys
@@ -121,7 +118,6 @@ window.title('Hello Python')
 window.geometry("500x300+10+10")
 window.mainloop()
 ```
-***
 De plus, il est important de remplacer le « COM6 » par le port qui correspond à votre Arduino. Afin de déterminer le port attribué à votre Arduino il faut installer l’application Arduino sur votre poste puis aller dans l’onglet « outils » puis appuyer sur port.
 
 
