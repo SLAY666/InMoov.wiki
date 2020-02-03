@@ -1,6 +1,7 @@
-# Étapes d'installation: \*### Attention, doit être installé sur la plus récente version de Raspbian
+# Étapes d'installation: 
+### *Attention, doit être installé sur la plus récente version de Raspbian*
 
-### 1. Création ou connexion au compte d'Amazon : https://developer.amazon.com 
+1. Création ou connexion au compte d'Amazon : https://developer.amazon.com 
 
    1.1 Une fois sur le site, dans la section "amazon alexa", cliquez sur "Alexa".
 
