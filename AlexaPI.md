@@ -1,4 +1,4 @@
-# Étapes d'installation: **Attention, doit être installé sur la plus récente version de Raspbian**
+# Étapes d'installation: \*### Attention, doit être installé sur la plus récente version de Raspbian
 
 ### 1. Création ou connexion au compte d'Amazon : https://developer.amazon.com 
 
