@@ -123,4 +123,4 @@ De plus, il est important de remplacer le « COM6 » par le port qui correspond 
 
 
 
- 
+ \-Étienne Bouchard, Lisa Caissy, Jimmy Pellerin
