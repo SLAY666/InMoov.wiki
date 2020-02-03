@@ -15,4 +15,4 @@ Voici les étapes pour créer un "Applet" personnalisé.
 - "InMoov trigger call me" : fait faire un signe d'appel à la main d'InMoov
 
 
-- Étienne Bouchard, Lisa Caissy et Jimmy Pellerin
+\- Étienne Bouchard, Lisa Caissy et Jimmy Pellerin
