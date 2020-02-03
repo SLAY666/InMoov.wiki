@@ -1,0 +1,1 @@
+Afin de créer des commandes personnalisées avec Alexa, il est possible de créer un "skill" à partir de l'application mobile d'Alexa. Dans notre cas, les appareils utilisant AlexaPI ne sont pas reconnus au sein de celle-ci. Il nous faut donc utiliser un service comme IFTTT (**I**f **T**his **T**hen **T**hat).
