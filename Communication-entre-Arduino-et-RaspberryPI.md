@@ -1,5 +1,5 @@
 ### Préambule
-Il est possible de controller les servos moteurs directement à partir d'un RaspberryPI. Cependant, cette méthode peu s'avérer être moins efficace dans certaines situations. Le texte qui suit explique les différentes étapes nécessaires à la communication entre le RaspberryPI, servant de cerveau, et un ou plusieurs Arduinos servant de controlleurs aux servos.
+Il est possible de contrôler les servos moteurs directement à partir d'un RaspberryPI. Cependant, cette méthode peu s'avérer être moins efficace dans certaines situations. Le texte qui suit explique les différentes étapes nécessaires à la communication entre le RaspberryPI, servant de cerveau, et un ou plusieurs Arduinos servant de controlleurs aux servos.
 
 ### Code nécessaire sur les Arduinos
 Tout d'abord, il est nécessaire de programmer les Arduinos afin de pouvoir recevoir les instructions depuis le RaspberryPI via USB.
