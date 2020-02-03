@@ -252,4 +252,4 @@ platforms:
       failure: ""
       success: ""
 ```
--Étienne Bouchard, Lisa Caissy, Jimmy Pellerin
+\-Étienne Bouchard, Lisa Caissy, Jimmy Pellerin
