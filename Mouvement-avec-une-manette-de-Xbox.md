@@ -18,9 +18,9 @@
 
    ```Roscore```
 
-2. Ouvrir un autre terminal et lancer le listner:
+2. Ouvrir un autre terminal et lancer le listener:
 
-   ```python listner.py```
+   ```python listener.py```
 
 3. Ouvrir un autre terminal et lancer le talker:
 
