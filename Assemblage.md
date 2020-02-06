@@ -2,23 +2,36 @@
 
 ## Mesures pour les moteurs
 
-### Coup muscles sur le côter
-- Min
-- Max
-### Coup muscle devant
-- Min
-- Max
+### Coup pistons côté
+- Min : 65
+- Max : 165
+### Coup piston devant
+- Min : ?
+- Max : ?
 ### Coup rotation
-- Min
-- Max
+- Min : ?
+- Max : ?
+### Machoir
+- Min : 20
+- Max : 120
+- Actuation range : 180
+- Set pulse with range 500-2600
 
-### Épaules
+### Épaules (Haut et bas)
 #### Droit
-- Min
-- Max
+- Min : 91
+- Max : 135
+- Actuation range : 180
+- Set pulse with range 556-2420
 #### Gauche
-- Min
-- Max
+- Min : 65
+- Max : 105
+- Actuation range : 180
+- Set pulse with range 556-2420
+
+### Yeux (bas haut)
+- Min : 0
+- Max : 75
 
 ## Pièces à faire attention
 - Pièce dans les épaules
